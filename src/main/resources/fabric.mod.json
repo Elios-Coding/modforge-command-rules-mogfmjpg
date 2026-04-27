@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "command-rules-mogfmjpg",
+  "version": "${version}",
+  "name": "DropMultiplier",
+  "description": "Client-side Fabric mod that logs on load and applies a fixed pickup-time item stack multiplier via Mixin for compatibility.",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/command-rules-mogfmjpg/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.modforge.commandrules.CommandRulesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "command-rules-mogfmjpg.mixins.json"
+  ]
+}
